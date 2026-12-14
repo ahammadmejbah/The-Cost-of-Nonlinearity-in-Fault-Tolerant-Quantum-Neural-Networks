@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and the data record."
+title: "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks: open tools"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ahammadmejbah/The-Cost-of-Nonlinearity-in-Fault-Tolerant-Quantum-Neural-Networks"
+authors:
+  - family-names: Ahammad
+    given-names: Mejbah
+    orcid: "https://orcid.org/0000-0002-8759-0589"
+    affiliation: "American International University-Bangladesh"
+  - family-names: Islam
+    given-names: Tashin
+    orcid: "https://orcid.org/0009-0004-6930-3314"
+    affiliation: "American International University-Bangladesh"
+  - family-names: Miah
+    given-names: Md. Saef Ullah
+    orcid: "https://orcid.org/0000-0003-4587-4636"
+    affiliation: "American International University-Bangladesh"
+  - family-names: Rahman
+    given-names: M. Mostafizur
+    orcid: "https://orcid.org/0000-0002-3788-1118"
+    affiliation: "American International University-Bangladesh"
+preferred-citation:
+  type: article
+  title: "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks"
+  authors:
+    - family-names: Ahammad
+      given-names: Mejbah
+    - family-names: Islam
+      given-names: Tashin
+    - family-names: Miah
+      given-names: Md. Saef Ullah
+    - family-names: Rahman
+      given-names: M. Mostafizur
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2612.14542"
+references:
+  - type: dataset
+    title: "Data for: The cost of nonlinearity in fault-tolerant quantum neural networks"
+    authors:
+      - family-names: Ahammad
+        given-names: Mejbah
+    doi: "10.5281/zenodo.24948805"
+    year: 2026
