@@ -1,2 +1,6 @@
 numpy>=1.20
 pytest>=7  # only for the unit tests
+# shared sub-sums also need a C++ compiler (g++ or clang++)
+# scripts/build_networks.py also needs:
+pandas>=1.5
+scikit-learn>=1.1

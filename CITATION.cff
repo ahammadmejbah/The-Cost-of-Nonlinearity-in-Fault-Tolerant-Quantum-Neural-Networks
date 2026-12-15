@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper and the data record."
-title: "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks: open tools"
-version: 1.0.0
+title: "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks: open tools and gate-level builder"
+version: 2.0.0
+date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/ahammadmejbah/The-Cost-of-Nonlinearity-in-Fault-Tolerant-Quantum-Neural-Networks"
 authors:
@@ -43,5 +44,6 @@ references:
     authors:
       - family-names: Ahammad
         given-names: Mejbah
-    doi: "10.5281/zenodo.24948805"
+    doi: "10.5281/zenodo.25249404"
+    version: "2.0"
     year: 2026

@@ -2,7 +2,7 @@
 """Recompute the paper's headline numbers from the raw results on Zenodo.
 
 Paper: "The Cost of Nonlinearity in Fault-Tolerant Quantum Neural Networks"
-Data:  https://doi.org/10.5281/zenodo.24948805
+Data:  https://doi.org/10.5281/zenodo.25249404
 
 Usage:
     python scripts/check_paper_numbers.py path/to/FTQNN_data/results

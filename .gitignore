@@ -1,6 +1,11 @@
-__pycache__/
+
 *.pyc
+*.zip
 .pytest_cache/
 .venv/
 FTQNN_data/
-*.zip
+__pycache__/
+cse/cse
+cse/cse.exe
+cse/lift
+cse/lift.exe
